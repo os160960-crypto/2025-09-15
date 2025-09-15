@@ -1,0 +1,101 @@
+body,
+h1 {
+  margin: 0;
+}
+
+/*
+	3. body에 백그라운드 이미지를 붙여주세요.
+	서체는 arial, 서체 크기는 0.9em
+
+	4. 버튼요소를 꾸며주세요.
+
+	5. 버튼Hover시를 꾸며주세요.
+
+	6. 팝업창을 만들어주세요.
+
+	7. .window.open일때의 css를 작성하세요.
+*/
+body {
+	background-image: url('imges/bg.jpg');
+	font-size: 0.9em;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.opener  {
+	width: 300px;
+	height: 300px;
+	background-color: rgb(255, 255, 255);
+	
+
+	font-size: 30px;
+	color: red;
+	text-decoration: none;
+	text-align: center;
+	line-height: 300px;
+	font-family: 700;
+	border-radius: 100%;
+	letter-spacing: 4px;
+
+	position: absolute;
+	top: 50%;
+	transform: transition('-50%');
+	left: 10%;
+	transform: translateY(-50%);
+
+	transition: all 1s;
+}
+
+.opener:hover {
+	background-color: black;
+	letter-spacing: 30px;
+	text-indent: 30px;
+	color: white;
+
+}
+
+.window {
+	width: 500px;
+	height: 300px;
+	background-image: url('modal-bg.png');
+	border: 3px solid black;
+
+	position: absolute;
+	left: 50%;
+	top: -20%;
+	transform: translate(-50%, -50%);
+	transition: all 1s;
+}
+
+.window.open {
+	top: 50%;
+}
+
+.window h1 {
+	background-color: rgba(255, 255, 255, 0.8);
+	border-bottom: 1px solid #dadada;
+	height: 100px;
+	line-height: 100px;
+	text-align: center;
+}
+.window .button-set {
+	background-color: rgba(0, 0, 0, 0.8);
+	position: absolute;
+	bottom: 0;
+	width: 100%;
+	padding: 10px 0;
+	text-align: center;
+}
+
+.window .button-set a {
+	display: inline-block;
+	border: 1px solid #fbb804;
+	color:#fbb804 ;
+	text-decoration: none;
+	height: 40px;
+	line-height: 40px;
+	padding: 0 20px;
+	
+}
+.window .button-set a:hover {
+	background-color: rgba(251, 184, 4, 0.2);
+	color: black;
+}
